@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+header{
+    margin: 20px;
+}
+header h2{
+    font-weight: lighter;
+}
+main{
+    margin: 20px;
+    padding-top: 20px;
+}
+
+main h2{
+    font-weight: lighter;
+}
+
+main p{
+    margin-bottom: 20px;
+}
+
+.figure {
+    /* border: 1px solid red; */
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-content: center;
+    object-fit: cover;
+    
+}
+
+.figure img{
+    width: auto;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 3px 3px 3px 3px rgba(0, 0, 0, 1.0);
+    object-fit: cover;
+}
+
+footer{
+    border-top: 3px solid gray;
+    margin-top: 50px;
+    padding-bottom: 50px;
+}
+
+footer p{
+    text-align: center;
+    padding-top: 30px;
+    font-weight: bold;
+}
